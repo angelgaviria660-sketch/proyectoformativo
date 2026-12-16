@@ -13,7 +13,7 @@ public class DetallePedido {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "id_pedido")
-    private Pedido pedido;
+    private pedido pedido;
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "id_ingrediente")
@@ -24,8 +24,8 @@ public class DetallePedido {
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
-    public Pedido getPedido() { return pedido; }
-    public void setPedido(Pedido pedido) { this.pedido = pedido; }
+    public pedido getPedido() { return pedido; }
+    public void setPedido(pedido pedido) { this.pedido = pedido; }
     public Ingrediente getIngrediente() { return ingrediente; }
     public void setIngrediente(Ingrediente ingrediente) { this.ingrediente = ingrediente; }
     public BigDecimal getCantidadUsada() { return cantidadUsada; }

@@ -1,6 +1,6 @@
 package co.edu.sena.adso.comidasrapidasla37.servicio;
 
-import co.edu.sena.adso.comidasrapidasla37.modelo.Pedido;
+import co.edu.sena.adso.comidasrapidasla37.modelo.pedido;
 import co.edu.sena.adso.comidasrapidasla37.repositorio.PedidoRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -14,24 +14,24 @@ public class PedidoService {
         this.repo = repo;
     }
 
-    public List<Pedido> listarTodos() {
+    public List<pedido> listarTodos() {
         return repo.findAll();
     }
 
-    public Pedido buscarPorId(Long id) {
+    public pedido buscarPorId(Long id) {
         return repo.findById(id)
                 .orElseThrow(() -> new IllegalArgumentException("Pedido no encontrado"));
     }
 
     @Transactional
-    public Pedido registrarPedido(Pedido pedido) {
+    public pedido registrarPedido(pedido pedido) {
         pedido.setEstado("en preparacion");
         return repo.save(pedido);
     }
 
     @Transactional
-    public Pedido actualizarEstado(Long id, String nuevoEstado) {
-        Pedido p = buscarPorId(id);
+    public pedido actualizarEstado(Long id, String nuevoEstado) {
+        pedido p = buscarPorId(id);
         p.setEstado(nuevoEstado);
         return repo.save(p);
     }
