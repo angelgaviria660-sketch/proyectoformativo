@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class Comidasrapidasla37Application {
 
-	public static void main(String[] args) {
-		SpringApplication.run(Comidasrapidasla37Application.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(Comidasrapidasla37Application.class, args);
+    }
 
 }
